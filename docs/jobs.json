@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:25:14.459515Z",
+ "updated": "2026-12-22T04:00:31.722670Z",
  "jobs": [
   {
    "region": "uk",
@@ -23,6 +23,18 @@
    "pay": "未公布",
    "url": "https://www.reed.co.uk/jobs/senior-pensions-transfer-administrator/57677959",
    "date": "2026-12-11",
+   "sponsor": false
+  },
+  {
+   "region": "uk",
+   "kind": "assoc",
+   "title": "Reward - Senior Manager",
+   "company": "Harvey Sutton Ltd",
+   "loc": "London",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/reward-senior-manager/57704564",
+   "date": "2026-12-21",
    "sponsor": false
   }
  ],

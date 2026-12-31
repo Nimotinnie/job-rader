@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:36:14.196533Z",
+ "updated": "2026-12-31T03:47:10.962583Z",
  "jobs": [
   {
    "region": "uk",
@@ -15,6 +15,78 @@
   },
   {
    "region": "uk",
+   "kind": "grad",
+   "title": "Senior Consultant - HR M&A Transactions",
+   "company": "EY",
+   "loc": "South West London",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/senior-consultant-hr-m-a-transactions/57717092",
+   "date": "2026-12-30",
+   "sponsor": true
+  },
+  {
+   "region": "uk",
+   "kind": "grad",
+   "title": "Assistant Director, Operational Due Diligence, Strategy and Execution, EY Parthenon",
+   "company": "EY",
+   "loc": "Central London",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/assistant-director-operational-due-diligence-strategy-and-execution-ey-parthenon/57716998",
+   "date": "2026-12-30",
+   "sponsor": true
+  },
+  {
+   "region": "uk",
+   "kind": "grad",
+   "title": "Strategy and Execution - Software Strategy Group - Product & Technology - Director",
+   "company": "EY",
+   "loc": "SE12AF",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/strategy-and-execution-software-strategy-group-product-technology-director/57717386",
+   "date": "2026-12-30",
+   "sponsor": true
+  },
+  {
+   "region": "uk",
+   "kind": "grad",
+   "title": "Associate Director, EY-Parthenon - Strategy and Execution - SSG - Product & Technology",
+   "company": "EY",
+   "loc": "SE12AF",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/associate-director-ey-parthenon-strategy-and-execution-ssg-product-technology/57717337",
+   "date": "2026-12-30",
+   "sponsor": true
+  },
+  {
+   "region": "uk",
+   "kind": "grad",
+   "title": "Senior Consultant - Insurance Technology Transformation, TC FS",
+   "company": "EY",
+   "loc": "Central London",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/senior-consultant-insurance-technology-transformation-tc-fs/57717058",
+   "date": "2026-12-30",
+   "sponsor": true
+  },
+  {
+   "region": "uk",
+   "kind": "assoc",
+   "title": "Operational Risk Associate",
+   "company": "WTW",
+   "loc": "RH11WS",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/operational-risk-associate/57721422",
+   "date": "2026-12-30",
+   "sponsor": false
+  },
+  {
+   "region": "uk",
    "kind": "assoc",
    "title": "Senior Pensions Transfer Administrator",
    "company": "WTW",
@@ -24,6 +96,18 @@
    "url": "https://www.reed.co.uk/jobs/senior-pensions-transfer-administrator/57677959",
    "date": "2026-12-11",
    "sponsor": false
+  },
+  {
+   "region": "uk",
+   "kind": "grad",
+   "title": "Senior Consultant, Process and Controls - Internal Audit Banking",
+   "company": "EY",
+   "loc": "Central London",
+   "annual": 0,
+   "pay": "未公布",
+   "url": "https://www.reed.co.uk/jobs/senior-consultant-process-and-controls-internal-audit-banking/57717252",
+   "date": "2026-12-30",
+   "sponsor": true
   },
   {
    "region": "uk",
